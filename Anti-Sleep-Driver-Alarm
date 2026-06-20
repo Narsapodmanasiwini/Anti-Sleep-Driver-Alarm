@@ -1,0 +1,40 @@
+# Anti Sleep Driver Alarm System
+
+## Overview
+The Anti Sleep Driver Alarm System is an embedded hardware project designed to detect driver drowsiness and alert the driver to prevent road accidents. The system continuously monitors the driver's eye activity using sensors. When signs of sleep or inactivity are detected, a buzzer alarm is activated immediately.
+
+This project focuses on road safety and helps reduce accidents caused by driver fatigue.
+
+---
+
+## Features
+- Detects driver drowsiness
+- Instant buzzer alert system
+- Low-cost and efficient design
+- Easy hardware implementation
+- Improves driver safety
+
+---
+
+## Technologies Used
+- Embedded Systems
+- Arduino Programming
+- Sensor-Based Detection
+- Electronics Hardware
+
+---
+
+## Components Used
+- Arduino UNO
+- IR Eye Blink Sensor
+- Buzzer
+- LED
+- Breadboard
+- Jumper Wires
+- Power Supply
+
+---
+
+## Working Principle
+The IR eye blink sensor continuously monitors the driver's eye movements. If the driver's eyes remain closed for a certain period, the system identifies it as drowsiness. The buzzer is then activated to alert the driver and prevent accidents.
+
